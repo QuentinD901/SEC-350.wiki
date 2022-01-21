@@ -1,1 +1,35 @@
-# Syslog Config
+# Configure Syslog Server
+  * Allow Ports through Firewall
+  * ```bash
+    sudo firewall-cmd --add-port=514/udp --add-port=514/tcp --permanent
+    sudo firewall-cmd --reload
+    ```
+
+  * Edit .conf to recieve messages
+  * ```bash
+    sudo vi /etc/rsyslog.conf
+    ```
+  * Uncomment the following:
+  * ```bash
+    $ModLoad imudp
+    $UDPServerRun 514
+    ```
+  * ```bash
+    $ModLoad imtcp
+    $TCPServerRun 514
+    ```
+
+# Configure Syslog Client
+  * Create config file
+  * ```bash
+    sudo nano /etc/rsyslog.d/sec350.conf
+    ```
+  * Add the following to the file:
+  * ```bash
+    user.notice @SyslogServerIP
+    ``` 
+  * Restart Syslog Service
+  * ```bash
+    sudo systemctl restart rsyslog
+    ```
+ 
