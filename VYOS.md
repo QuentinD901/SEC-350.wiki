@@ -33,3 +33,9 @@
   * ```
     set system name-server DNS_IP
     ```
+
+# Change Password
+  * Set or Update User Password
+  * ```
+    set system login user [username] authentication plaintext-password [password]
+    ```
