@@ -35,6 +35,7 @@
 
 # Custom Drop-In File
   * [03-sec350.conf](https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf)
+    * This configuration file will dynamically create and name files based upon hostname, date and process name. Input over udp 514 is associated with the RemoteDevice ruleset which in turn uses the dynamic template configuration called “DynFile”.
 
 # Log Authorization Events
   * Edit Client Config, append:
