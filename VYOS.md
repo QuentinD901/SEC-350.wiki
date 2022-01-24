@@ -39,3 +39,28 @@
   * ```
     set system login user [username] authentication plaintext-password [password]
     ```
+
+# SSH
+  * Turn on SSH
+  * ```
+    set service ssh listen-address [IP]
+    ```
+  * Create public key (on rw01)
+  * ```
+    ssh-keygen -b 2048 -t rsa
+    ```
+  * Send Over to VYOS and Add Contents to Authorized Keys
+  * ```
+    scp /path/to/publickey user@remoteHost:/path/to/.ssh
+    cat id_rsa.pub >> authorized_keys
+    ```
+
+# Log Authorization Events
+  * Edit Client Config, append:
+  * ```
+    authpriv.* @LogIP
+    ```
+  * Edit FW to Send Auth Messages
+  * ```
+    set system syslog host [LogIP] facility authpriv level info
+    ```
