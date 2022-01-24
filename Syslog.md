@@ -33,7 +33,10 @@
     sudo systemctl restart rsyslog
     ```
 
- # Log Authorization Events
+# Custom Drop-In File
+  * [03-sec350.conf](https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf)
+
+# Log Authorization Events
   * Edit Client Config, append:
   * ```
     authpriv.* @LogIP
