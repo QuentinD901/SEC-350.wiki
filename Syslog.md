@@ -1,6 +1,6 @@
 # Configure Syslog Server
   * Allow Ports through Firewall
-  * ```bash
+  * ```
     sudo firewall-cmd --add-port=514/udp --add-port=514/tcp --permanent
     sudo firewall-cmd --reload
     ```
