@@ -32,4 +32,9 @@
   * ```bash
     sudo systemctl restart rsyslog
     ```
- 
+
+ # Log Authorization Events
+  * Edit Client Config, append:
+  * ```
+    authpriv.* @LogIP
+    ```
