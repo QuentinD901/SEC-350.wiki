@@ -56,10 +56,6 @@
     ```
 
 # Log Authorization Events
-  * Edit Client Config, append:
-  * ```
-    authpriv.* @LogIP
-    ```
   * Edit FW to Send Auth Messages
   * ```
     set system syslog host [LogIP] facility authpriv level info
