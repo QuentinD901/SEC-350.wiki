@@ -15,7 +15,7 @@
     set interfaces ethernet ethX address IPADDRESS/MASK
     ```
 
-  * NAT Config
+# NAT Config
   * ```
     set nat source rule 10 description "DESCRIPTION"
     set nat source rule 10 outbound-interface ethX
