@@ -1,3 +1,12 @@
+# Updating VyOS
+  * Go to [vyos.net](https://vyos.net/get/nightly-builds/) and pick the iso you need
+  * Within VyOS input the following (not in config):
+  * ```
+    add system image <URL TO ISO GOES HERE>
+    ```
+  * Follow the default for any prompts
+  * reboot system
+  
 # Configure Hostname
   * Set Hostname
   * ```
