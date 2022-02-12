@@ -1,4 +1,4 @@
-# **ALWAYS COMMIT AND SAVE!**
+# **_ALWAYS COMMIT AND SAVE!_**
 
 # Configure Syslog Server
   * Allow Ports through Firewall
@@ -103,4 +103,4 @@
         ```
   * Check logs to see why the traffic was blocked
 
-# **ALWAYS COMMIT AND SAVE!**
+# **_ALWAYS COMMIT AND SAVE!_**
