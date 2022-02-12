@@ -89,3 +89,14 @@
        set firewall name [zone]-to-[zone] rule [number] action accept
        set firewall name [zone]-to-[zone] rule [number] state established enable
        ```
+
+# Debugging Firewall Blocks 
+  * Run a logger test on web01 to log01, while tailing on /var/log/messages 
+    * On the firewall run:
+      * ```
+        tail -f /var/log/messages | grep LAN
+    * On the log01 run:
+      * ```
+        logger -t testfw message to log01
+        ```
+  * Check logs to see why the traffic was blocked
