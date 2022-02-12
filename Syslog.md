@@ -1,3 +1,5 @@
+# **ALWAYS COMMIT AND SAVE!**
+
 # Configure Syslog Server
   * Allow Ports through Firewall
   * ```
@@ -100,3 +102,5 @@
         logger -t testfw message to log01
         ```
   * Check logs to see why the traffic was blocked
+
+# **ALWAYS COMMIT AND SAVE!**
