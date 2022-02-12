@@ -61,3 +61,31 @@
         set nat source rule 20 source address 172.16.200.0/28
         set nat source rule 20 translation address masquerade 
         ```
+
+# Firewall Zones
+  * Create and Link
+  * ```
+    set zone-policy zone [zone-name] interface [interface-name] 
+    ```    
+
+# Firewall Rules
+ * Default Drop Rules & Set Policy
+  * ```
+    set firewall name [zone]-to-[zone] default-action drop
+    set firewall name [zone-]to[-zone] enable-default-log
+    set zone-policy zone [zone-name] from [zone-name] firewall name [ZoneToZone-name]
+    ``` 
+
+  * Rules
+  * ```
+    set firewall name [zone]-to-[zone] rule [number] action accept
+    set firewall name [zone]-to-[zone] rule [number] destination address [IP]
+    set firewall name [zone]-to-[zone] rule [number] destination port [port-number]
+    set firewall name [zone]-to-[zone] rule [number] protocol [protocol-id]
+    set firewall name [zone]-to-[zone] rule [number] description "description of rule"
+    ```
+     * Allow connections back out again:
+     * ```
+       set firewall name [zone]-to-[zone] rule [number] action accept
+       set firewall name [zone]-to-[zone] rule [number] state established enable
+       ```
