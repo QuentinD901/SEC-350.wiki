@@ -42,3 +42,22 @@
   * ```
     authpriv.* @LogIP
     ```
+
+# RIP
+  * First remove all static route info if there is any
+  * On fw01 - input:
+  * ```
+    set protocols rip [LAN-interface]
+    set protocols rip network [DMZ-CIDR]
+    ```
+  * On fw-mgmt - input:
+  * ```
+    set protocols rip [LAN-interface]
+    set protocols rip network [MGMT-CIDR]
+    ```
+    # Tweak NAT on fw01
+      * create new rule 
+      * ```
+        set nat source rule 20 source address 172.16.200.0/28
+        set nat source rule 20 translation address masquerade 
+        ```
