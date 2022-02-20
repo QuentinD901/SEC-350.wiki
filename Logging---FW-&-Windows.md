@@ -38,7 +38,7 @@
        net start w32time
        ```
   *  Sync Time
-      * ```
+     * ```
        w32tm /resync
        ```
   *  Check Sync
