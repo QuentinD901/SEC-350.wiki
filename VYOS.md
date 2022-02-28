@@ -31,6 +31,15 @@
     set nat source rule 10 source address IP-ADDRESS/CIDR
     set nat source rule 10 translation address masquerade
     ```
+  # Port Forwarding
+    * Create Rule
+    * ``` 
+      set nat destination rule 10 description [DESCRIPTION]
+      set nat destination rule 10 destination [port]
+      set nat destination rule 10 inbound-interface [int]
+      set nat destination rule 10 protocol [protocol]
+      set nat destination rule 10 translation address [IP]
+      set nat destination rule 10 translation port [port]
 
 # Configure Gateway & DNS
   * Set Route
