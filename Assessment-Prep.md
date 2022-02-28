@@ -1,1 +1,1 @@
-# [FW01 config]()
+# [edge01 config](https://github.com/QuentinD901/SEC-350/blob/main/assessment-prep/fw-config.bash)
