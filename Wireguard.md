@@ -1,2 +1,18 @@
 # Wireguard Install
   * [Install Here](https://www.wireguard.com/install/)
+
+# Edge01 
+* Wireguard
+  * ```
+    set interfaces wireguard wg0 address '10.0.99.1/24'
+    set interfaces wireguard wg0 peer traveler-quentin allowed-ips '10.0.99.100/32'
+    set interfaces wireguard wg0 peer traveler-quentin public-key traveler-key-goes-here
+    set interfaces wireguard wg0 port '51820'
+    run generate pki wireguard key-pair install interface wg0
+
+# Traveler
+  * Add Edge01 private key generated on traveler
+  * Add Edge01 public key from Edge01
+  * Add WAN IP of Edge01
+
+# MGMT
