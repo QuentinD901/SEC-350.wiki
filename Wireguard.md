@@ -16,3 +16,4 @@
   * Add WAN IP of Edge01
 
 # MGMT
+  * Enable RDP
