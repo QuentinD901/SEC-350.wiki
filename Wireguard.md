@@ -10,7 +10,7 @@
     set interfaces wireguard wg0 port '51820'
     run generate pki wireguard key-pair install interface wg0
 
-* WG Zone Policy
+* VPN Firewall Config
   * ```
     set zone-policy zone VPN interface wg0
     set zone-policy zone VPN from LAN firewall name LAN-to-VPN
@@ -18,6 +18,12 @@
     ```
 
 # FW-MGMT
+* VPN Firewall Config
+  * ```
+    set zone-policy zone VPN interface wg0
+    set zone-policy zone VPN from LAN firewall name LAN-to-VPN
+    set zone-policy zone LAN from VPN firewall name VPN-to-LAN
+    ```
 
 # Traveler
   * Add Edge01 private key generated on traveler
