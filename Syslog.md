@@ -1,5 +1,3 @@
-# **_ALWAYS COMMIT AND SAVE!_**
-
 # Configure Syslog Server
   * Allow Ports through Firewall
   * ```
